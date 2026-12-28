@@ -1,0 +1,6 @@
+{
+  "name": "SPL Meter",
+  "description": "Real-time Sound Pressure Level meter with IEC 61672-1 A/C/Z frequency weighting, background foreground monitoring, customizable threshold alerts, calibration offset, and live decibel history graph.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
